@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DAIICT\\Projects\\ProjGrp031\\PROJECT-31\\Zaplearn\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EFCF31B-9FF1-4D8E-8DE5-DFB1D56DF18B}|WebApplication1\\Zaplearn.csproj|e:\\daiict\\projects\\projgrp031\\project-31\\zaplearn\\webapplication1\\webapplication1\\landing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3EFCF31B-9FF1-4D8E-8DE5-DFB1D56DF18B}|WebApplication1\\Zaplearn.csproj|solutionrelative:webapplication1\\landing.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EFCF31B-9FF1-4D8E-8DE5-DFB1D56DF18B}|WebApplication1\\Zaplearn.csproj|e:\\daiict\\projects\\projgrp031\\project-31\\zaplearn\\webapplication1\\webapplication1\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3EFCF31B-9FF1-4D8E-8DE5-DFB1D56DF18B}|WebApplication1\\Zaplearn.csproj|solutionrelative:webapplication1\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Signup.aspx",
+              "DocumentMoniker": "E:\\DAIICT\\Projects\\ProjGrp031\\PROJECT-31\\Zaplearn\\WebApplication1\\WebApplication1\\Signup.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\Signup.aspx",
+              "ToolTip": "E:\\DAIICT\\Projects\\ProjGrp031\\PROJECT-31\\Zaplearn\\WebApplication1\\WebApplication1\\Signup.aspx",
+              "RelativeToolTip": "WebApplication1\\Signup.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-06T17:35:32.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Landing.aspx",
+              "DocumentMoniker": "E:\\DAIICT\\Projects\\ProjGrp031\\PROJECT-31\\Zaplearn\\WebApplication1\\WebApplication1\\Landing.aspx",
+              "RelativeDocumentMoniker": "WebApplication1\\Landing.aspx",
+              "ToolTip": "E:\\DAIICT\\Projects\\ProjGrp031\\PROJECT-31\\Zaplearn\\WebApplication1\\WebApplication1\\Landing.aspx",
+              "RelativeToolTip": "WebApplication1\\Landing.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-03-06T16:15:37.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
